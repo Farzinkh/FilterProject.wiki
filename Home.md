@@ -6,7 +6,7 @@ then choose one of this sequence to set your environment:
 _first_ : use prebuild environmrnt and clone filterproject.yml as your environment.
 
 _second_ :create new environment by this command
-`conda create --name <envname> --file requirements.txt`
+`conda create --name <envname> --file requirements.txt python=3.7`
 
 and run program by `python home.py`
 

@@ -8,7 +8,7 @@ _first_ : use prebuild environmrnt and clone filterproject.yml as your environme
 _second_ :create new environment by this command
 `conda create --name <envname> --file requirements.txt python=3.7`
 
-and run program by `python filtermaker.py`
+and run program by `python Filtermaker.py`
 
 if you are interested in this project and want to do any changes or development or debuging please feel free to use it. 
 last verion : [V1.0](https://github.com/Farzinkh/FilterProject/archive/v1.0.zip)

@@ -14,7 +14,7 @@ _second_ :create new environment by this command
 and run program by `python Filtermaker.py`
 
 if you are interested in this project and want to do any changes or development or debuging please feel free to use it. 
-last verion : [V1.0](https://github.com/Farzinkh/FilterProject/archive/v1.0.zip)
+last verion : [V1.0 master](https://github.com/Farzinkh/FilterProject/archive/v1.0.zip)
 good luck
 
 TO DO: 

@@ -5,7 +5,7 @@ then choose one of this sequence to set your environment:
 
 _first_ : use prebuild environmrnt and clone filterproject.yml as your environment.
 
-`conda env create --name clone_envname -f filterproject.yml`
+`conda env create --name <envname> -f filterproject.yml`
 
 _second_ :create new environment by this command
 

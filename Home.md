@@ -1,6 +1,6 @@
 ### Schematic maker for LC,RC & RLC electronic filters
 
-please install [Anaconda](http://www.anaconda.com/products/individual) and download program [V1.0](https://github.com/Farzinkh/FilterProject/archive/master.zip) and extract it wherever you want and `cd FilterProject`
+please install [Anaconda](http://www.anaconda.com/products/individual) and download program [V1.0 master](https://github.com/Farzinkh/FilterProject/archive/master.zip) and extract it wherever you want and `cd FilterProject`
 then choose one of this sequence to set your environment:
 
 _first_ : use prebuild environmrnt and clone filterproject.yml as your environment.

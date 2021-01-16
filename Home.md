@@ -4,9 +4,11 @@ please install [Anaconda](http://www.anaconda.com/products/individual) and downl
 then choose one of this sequence to set your environment:
 
 _first_ : use prebuild environmrnt and clone filterproject.yml as your environment.
+
 `conda env create -f filterproject.yml`
 
 _second_ :create new environment by this command
+
 `conda create --name <envname> --file requirements.txt python=3.7`
 
 and run program by `python Filtermaker.py`
